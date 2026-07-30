@@ -1,0 +1,28 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Private/raw data
+data/raw/
+data/processed/
+
+# Keep public-safe sample data
+!data/sample/
+!data/sample/*.csv
+
+# Models and large artifacts
+models/
+*.pkl
+*.joblib
+*.npy
+
+# Heavy outputs
+outputs/topic_modeling*/
+outputs/dashboard_assets/
+
+# Keep screenshots and selected charts
+!outputs/screenshots/
+!outputs/screenshots/*.png
+!outputs/engagement_model/
+!outputs/engagement_model/*.png
